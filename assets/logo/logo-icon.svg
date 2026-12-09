@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="HIMALVIBE">
+  <defs>
+    <linearGradient id="hvSun2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B96848"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="20" r="12" fill="url(#hvSun2)"/>
+  <path d="M4 56 L20 30 L28 38 L36 20 L46 36 L54 28 L60 56 Z" fill="#173D35"/>
+  <path d="M32 24 L36 20 L40 24 Z" fill="#F6F3EA"/>
+</svg>

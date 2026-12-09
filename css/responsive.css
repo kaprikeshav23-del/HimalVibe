@@ -1,0 +1,39 @@
+/* ============================================================
+   HIMALVIBE Responsive Utilities
+   Mobile-first breakpoints
+   ============================================================ */
+
+/* Small devices */
+@media (max-width: 575.98px) {
+  :root {
+    --fs-4xl: 2rem;
+    --fs-5xl: 2.5rem;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .container {
+    padding: 0 var(--space-4);
+  }
+}
+
+/* Large devices */
+@media (min-width: 992px) {
+  .container {
+    padding: 0 var(--space-6);
+  }
+}
+
+/* Hide on mobile */
+.hide-mobile { display: none; }
+@media (min-width: 768px) { .hide-mobile { display: initial; } }
+
+@media (max-width: 767.98px) {
+  .grid--3, .grid--4 { grid-template-columns: 1fr; }
+  .about { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: repeat(2,1fr); }
+  .site-nav { display: none; }
+}
+.hide-desktop { display: initial; }
+@media (min-width: 768px) { .hide-desktop { display: none; } }
