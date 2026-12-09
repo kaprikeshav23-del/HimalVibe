@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HIMALVIBE Admin Login</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Poppins", system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0B1F3A 0%, #173D35 50%, #263746 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 20%, rgba(217,164,65,0.25), transparent 60%);
+  }
+  .card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255,255,255,0.96);
+    border-radius: 16px;
+    padding: 40px 36px;
+    box-shadow: 0 24px 48px rgba(0,0,0,0.35);
+    text-align: center;
+  }
+  .brand { font-family: "Playfair Display", Georgia, serif; font-size: 26px; color: #173D35; letter-spacing: 2px; margin-bottom: 6px; }
+  .tagline { font-size: 11px; color: #D9A441; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 28px; }
+  h1 { font-size: 22px; color: #263746; margin-bottom: 6px; }
+  .sub { font-size: 13px; color: #666; margin-bottom: 24px; }
+  .field { text-align: left; margin-bottom: 16px; }
+  label { display: block; font-size: 13px; color: #263746; margin-bottom: 6px; font-weight: 500; }
+  input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color .2s;
+  }
+  input:focus { border-color: #D9A441; }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 13px; }
+  .row label { margin: 0; display: flex; align-items: center; gap: 6px; font-weight: 400; }
+  .row a { color: #D9A441; text-decoration: none; }
+  .row a:hover { text-decoration: underline; }
+  .btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #173D35;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+  }
+  .btn:hover { background: #D9A441; color: #173D35; transform: translateY(-1px); }
+  .back { display: inline-block; margin-top: 18px; font-size: 13px; color: #173D35; text-decoration: none; }
+  .back:hover { color: #D9A441; }
+  @media (max-width: 480px) { .card { margin: 16px; padding: 32px 24px; } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">HIMALVIBE</div>
+    <div class="tagline">Feel the Himalayas. Live the Adventure.</div>
+    <h1>Welcome Back</h1>
+    <p class="sub">Sign in to your admin account</p>
+    <form action="#" method="post">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="admin@himalvibe.com" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required />
+      </div>
+      <div class="row">
+        <label><input type="checkbox" name="remember" /> Remember Me</label>
+        <a href="#">Forgot Password?</a>
+      </div>
+      <button type="submit" class="btn">Sign In</button>
+    </form>
+    <a class="back" href="index.html">← Back to Website</a>
+  </div>
+</body>
+</html>
