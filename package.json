@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "glob": "^15.0.3"
+  }
+}
